@@ -12,7 +12,7 @@ Enfocado en el diseño y despliegue de aplicaciones web escalables de principio 
 * **Lenguajes:** TypeScript, JavaScript, Python, SQL, Java, C.
 * **Frontend:** React, Vite, Tailwind CSS, CSS3, PWA.
 * **Backend & Cloud:** Supabase, PostgreSQL (RLS, Realtime), Cloudflare (Workers, Pages, Functions), Hono, APIs REST, Webhooks, OAuth.
-* **IA & Hardware:** Desarrollo asistido por IA (Antigravity), visión por computador, redes neuronales, Arduino Uno, Raspberry Pi.
+* **IA & Hardware:** Agentes de IA (Antigravity), visión por computador, redes neuronales, Arduino Uno, Raspberry Pi.
 * **DevOps & Herramientas:** Linux, Git, GitHub, Wrangler, CI/CD.
 
 ---
